@@ -1,1 +1,3 @@
-# como-comprar-power-ledger-powr
+[**Cómo comprar Power Ledger (POWR)**](https://topcryptoguide.com/como-comprar-power-ledger-powr/)
+
+Este artículo explica **cómo comprar Power Ledger (POWR)**, la criptomoneda del proyecto Power Ledger, que permite **intercambio de energía peer-to-peer** sobre blockchain para que usuarios puedan comprar y vender electricidad renovable. Para adquirir POWR normalmente necesitas **crear una cuenta en un exchange confiable que lo liste** (por ejemplo Binance, KuCoin o Bittrex), **verificar tu identidad** si corresponde y **depositar fondos** en fiat, tarjeta o stablecoins como USDT antes de ejecutar la compra desde la plataforma de trading. Muchas plataformas también permiten comprar POWR con **tarjeta de crédito/débito**. Tras la compra, se recomienda **mover tus tokens a un wallet seguro** donde controles tus claves privadas y protejas tus activos digitales.
